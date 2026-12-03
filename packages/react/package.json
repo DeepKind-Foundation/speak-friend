@@ -44,7 +44,7 @@
     "speak-friend": "workspace:*"
   },
   "devDependencies": {
-    "@testing-library/react": "16.3.0",
+    "@testing-library/react": "16.3.3",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
     "axe-core": "4.14.1",
